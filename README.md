@@ -132,6 +132,7 @@ Development file uploads are saved in `server/uploads/`. Configure Cloudinary fo
 2. Push this project to a GitHub repository.
 3. In Render, create a Blueprint from that repository. It will read the root `render.yaml` and deploy the `server` directory.
 4. Set `MONGO_URI` to the Atlas URI for database `meowmeow`. Render generates `JWT_SECRET`.
+   The free backend can spin down while idle, so its first request afterward may take longer.
 5. Add Cloudinary credentials to enable production image uploads.
 6. To enable email OTP and recovery in production, set `SMTP_USER` and `SMTP_PASS` in the Render environment; the blueprint defaults `SMTP_HOST`, `SMTP_PORT`, and `SMTP_SECURE` for Gmail. `SMTP_FROM` is optional and defaults to `SMTP_USER`. For Gmail, use a Google App Password; never add these credentials to the client or repository.
 7. Generate a VAPID key pair locally with `cd server && npm run generate-vapid`. Add the public key, private key, and a valid `VAPID_SUBJECT` to the Render environment. Never commit or share the private key.
