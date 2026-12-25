@@ -131,12 +131,13 @@ Development file uploads are saved in `server/uploads/`. Configure Cloudinary fo
 1. Create a MongoDB Atlas cluster and database user. Set its network access so Render can connect; use a strong password and keep the URI private.
 2. Push this project to a GitHub repository.
 3. In Render, create a Blueprint from that repository. It will read the root `render.yaml` and deploy the `server` directory.
-4. Set `MONGO_URI` to the Atlas URI for database `sapphire_chat_project`. Render generates `JWT_SECRET`.
+4. Set `MONGO_URI` to the Atlas URI for database `meowmeow`. Render generates `JWT_SECRET`.
 5. Add Cloudinary credentials to enable production image uploads.
 6. To enable email OTP and recovery in production, set `SMTP_USER` and `SMTP_PASS` in the Render environment; the blueprint defaults `SMTP_HOST`, `SMTP_PORT`, and `SMTP_SECURE` for Gmail. `SMTP_FROM` is optional and defaults to `SMTP_USER`. For Gmail, use a Google App Password; never add these credentials to the client or repository.
 7. Generate a VAPID key pair locally with `cd server && npm run generate-vapid`. Add the public key, private key, and a valid `VAPID_SUBJECT` to the Render environment. Never commit or share the private key.
-8. After deploying the frontend, set `CLIENT_URL` to its exact HTTPS origin and redeploy the backend.
-9. Check `https://YOUR-RENDER-SERVICE.onrender.com/health`; it should return `{"status":"ok"}`.
+8. To enable phone verification, add `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_VERIFY_SERVICE_SID` to the Render environment.
+9. After deploying the frontend, set `CLIENT_URL` to its exact HTTPS origin and redeploy the backend.
+10. Check `https://YOUR-RENDER-SERVICE.onrender.com/health`; it should return `{"status":"ok"}`.
 
 ### Vercel frontend
 
