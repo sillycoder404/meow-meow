@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <defs>
+    <linearGradient id="fur" x1="9" y1="7" x2="55" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe9f2"/>
+      <stop offset="1" stop-color="#f3a9c8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="59" rx="18" ry="3" fill="#e991b7" opacity=".2"/>
+  <path d="m10 30 3-21 17 13h4L51 9l3 22a22 22 0 1 1-44-1Z" fill="url(#fur)" stroke="#e99abd" stroke-width="1.4"/>
+  <path d="m17 20-1-6 9 7m14 0 9-7-1 7" fill="#ffd3e4"/>
+  <path d="M18 45c4-7 10-10 14-10s10 3 14 10c-4 6-9 9-14 9s-10-3-14-9Z" fill="#fff5f8" opacity=".9"/>
+  <ellipse cx="23" cy="34" rx="2.5" ry="3.3" fill="#4a3342"/>
+  <ellipse cx="41" cy="34" rx="2.5" ry="3.3" fill="#4a3342"/>
+  <circle cx="24" cy="33" r=".8" fill="#fff"/>
+  <circle cx="42" cy="33" r=".8" fill="#fff"/>
+  <ellipse cx="17" cy="42" rx="4" ry="2.2" fill="#ed91b4" opacity=".46"/>
+  <ellipse cx="47" cy="42" rx="4" ry="2.2" fill="#ed91b4" opacity=".46"/>
+  <path d="m29 42 3 2 3-2-3-2-3 2Z" fill="#df729d"/>
+  <path d="M32 44v2m0 0c-2 2-4 2-6 0m6 0c2 2 4 2 6 0" fill="none" stroke="#805166" stroke-linecap="round" stroke-width="1.6"/>
+  <path d="m17 42-9-2m9 5-9 1m39-4 9-2m-9 5 9 1" fill="none" stroke="#b56e8b" stroke-linecap="round" stroke-width="1.2"/>
+</svg>
