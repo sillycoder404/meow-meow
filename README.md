@@ -2,6 +2,8 @@
 
 React, Express, MongoDB, and Socket.io chat application with JWT authentication, private and group conversations, presence, typing indicators, unread counts, paginated history, and rich media sharing.
 
+**Live frontend:** https://meow-meow-delta-peach.vercel.app
+
 ## Setup
 
 ### Server
